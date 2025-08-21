@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Dashboard</h2>
+<form method="POST">
+  Amount: <input name="amount" type="number" step="0.01"><br>
+  Category: <input name="category"><br>
+  <button type="submit">Add Expense</button>
+</form>
+<hr>
+<form method="POST" action="{{ url_for('main.set_limit') }}">
+  Set Monthly Limit: <input name="limit" type="number" step="0.01">
+  <button type="submit">Set</button>
+</form>
+{% endblock %}
